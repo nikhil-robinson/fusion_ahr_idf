@@ -1,0 +1,11 @@
+version: "1.0.0"
+description: Fusion is a sensor fusion library for Inertial Measurement Units (IMUs), optimised for embedded systems.
+url: https://x-io.co.uk/downloads/madgwick-phd-thesis.pdf
+repository: https://github.com/nikhil-robinson/fusion_ahrs_idf.git
+documentation: https://github.com/tdk-invn-oss/motion.mcu.icm45686.driver
+issues: https://github.com/nikhil-robinson/fusion_ahrs_idf/issues
+dependencies:
+  ## Required IDF version
+  idf:
+    version: ">=5.2"
+  cmake_utilities: "0.*"
