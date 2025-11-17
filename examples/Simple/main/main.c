@@ -2,6 +2,8 @@
 #include <stdbool.h>
 #include <stdio.h>
 #include "esp_log.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
 
 #define SAMPLE_PERIOD (0.01f) // replace this with actual sample period
 
@@ -22,5 +24,6 @@ void app_main(void)
         const FusionEuler euler = FusionQuaternionToEuler(FusionAhrsGetQuaternion(&ahrs));
 
         ESP_LOGI(TAG,"Roll %0.1f, Pitch %0.1f, Yaw %0.1f\n", euler.angle.roll, euler.angle.pitch, euler.angle.yaw);
+        vTaskDelay(1);
     }
 }

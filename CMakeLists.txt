@@ -7,4 +7,4 @@ idf_component_register(
 )
 
 
-component_compile_options(-ffast-math -O3 -Wno-error=format=-Wno-format)
+component_compile_options(-ffast-math -O3 -Wno-error=missing-braces -Wno-missing-braces)
