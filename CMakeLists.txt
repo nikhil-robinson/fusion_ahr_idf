@@ -1,7 +1,6 @@
 
 idf_component_register(
-    SRCS    "icm45686.c"
-            fusion/Fusion/FusionAhrs.c 
+    SRCS    fusion/Fusion/FusionAhrs.c 
             fusion/Fusion/FusionCompass.c  
             fusion/Fusion/FusionOffset.c 
     INCLUDE_DIRS "." "fusion/Fusion/"
